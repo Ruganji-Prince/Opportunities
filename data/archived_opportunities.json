@@ -1,5 +1,8 @@
 [
   {
+    "additional_sources": [
+      "https://jobs.nottingham.ac.uk//rss/click.aspx"
+    ],
     "applicant_coverage": "unknown",
     "application_opening_date": null,
     "application_status": "unknown",
@@ -427,7 +430,7 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-11-07T17:10:27.136947+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
     "link_validation": "Source supplied URL; individual link not yet checked",
     "location": "Flexible: Poland, Spain, Portugal, Estonia, Romania, South Africa, and Kenya",
     "organization": "One Acre Fund",
@@ -511,7 +514,7 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-11-07T17:10:27.136947+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
     "link_validation": "Source supplied URL; individual link not yet checked",
     "location": "Nairobi, Kenya",
     "organization": "One Acre Fund",
@@ -590,8 +593,8 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-12-08T01:59:59.940617+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
-    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-27T05:45:36.307240+00:00",
     "location": "unknown",
     "organization": "unknown",
     "original_url": "https://www.opportunitiesforafricans.com/the-francesouth-africa-scholarship-programme-2027-for-southern-africans-to-study-in-france",
@@ -667,8 +670,8 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-12-26T21:50:16.336280+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
-    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-27T05:45:36.307240+00:00",
     "location": "unknown",
     "organization": "unknown",
     "original_url": "https://www.opportunitiesforafricans.com/commonwealth-phd-scholarships-2027-2028",
@@ -1111,8 +1114,8 @@
       "https://www.bath.ac.uk/jobs/rss/click.aspx"
     ],
     "intake": "unknown",
-    "last_updated": "2026-12-26T21:50:16.336280+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
+    "last_updated": "2026-12-27T05:45:36.307240+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
     "link_validation": "Source supplied URL; individual link not yet checked",
     "location": "unknown",
     "organization": "University of Bath",
@@ -3335,7 +3338,7 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-11-07T20:32:09.988314+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
     "link_validation": "Source supplied URL; individual link not yet checked",
     "location": "Germany",
     "organization": "Helmholtz-Zentrum Hereon",
@@ -3367,7 +3370,7 @@
       "https://www.hereon.de/innovation_transfer/communication_media/rss/rss_jobs_helmholtz.en.xml"
     ],
     "review_status": "",
-    "reviewed_at": "2026-12-26T21:50:16.336280+00:00",
+    "reviewed_at": "2026-12-27T05:45:36.307240+00:00",
     "salary": "unknown",
     "scholarship_information": "unknown",
     "skills_not_demonstrated": [
@@ -6553,8 +6556,8 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-12-26T21:50:16.336280+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
-    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-27T05:45:36.307240+00:00",
     "location": "unknown",
     "organization": "unknown",
     "original_url": "https://www.opportunitiesforafricans.com/2027-african-development-bank-group-shanghai-ocean-university-scholarship-bachelor-masters-and-phd-program",
@@ -16485,8 +16488,8 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-12-26T21:50:16.336280+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
-    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-27T05:45:36.307240+00:00",
     "location": "unknown",
     "organization": "unknown",
     "original_url": "https://www.opportunitiesforafricans.com/the-fao-innovation-beyond-the-buzzword-video-challenge-2026",
@@ -18303,8 +18306,8 @@
     ],
     "intake": "Fall 2027 Intake",
     "last_updated": "2026-11-11T18:25:27.432935+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
-    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-27T05:45:36.307240+00:00",
     "location": "Germany",
     "organization": "Max Planck School of Biomedical Artificial Intelligence",
     "original_url": "https://biomedicalai.maxplanckschools.org/4056/application-process",
@@ -18335,7 +18338,7 @@
       "https://biomedicalai.maxplanckschools.org/3449/program"
     ],
     "review_status": "",
-    "reviewed_at": "2026-12-26T21:50:16.336280+00:00",
+    "reviewed_at": "2026-12-27T05:45:36.307240+00:00",
     "salary": "unknown",
     "scholarship_information": "unknown",
     "skills_not_demonstrated": [],
@@ -33206,8 +33209,8 @@
     ],
     "intake": "unknown",
     "last_updated": "2026-12-26T21:50:16.336280+00:00",
-    "last_verified": "2026-12-26T21:50:16.336280+00:00",
-    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-27T05:45:36.307240+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-27T05:45:36.307240+00:00",
     "location": "unknown",
     "organization": "unknown",
     "original_url": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027",
@@ -34824,5 +34827,96 @@
       "health"
     ],
     "title": "Doctoral (PhD) student position in adipocyte RNA biology"
+  },
+  {
+    "applicant_coverage": "Global",
+    "application_opening_date": null,
+    "application_status": "unknown",
+    "application_url": "https://oportunidades.fapesp.br/10111",
+    "assessment": {
+      "conditions": [
+        "Nationality, qualifications and intended start date require organizer confirmation"
+      ],
+      "qualifications": "Confirm qualifications in the original announcement"
+    },
+    "category": "research",
+    "deadline": "2026-12-26T23:59:59+00:00",
+    "deadline_evidence": "EURAXESS Application Deadline: 26 Dec 2026 - 23:59 (UTC); datetime=2026-12-26T23:59:59+00:00",
+    "deadline_precision": "timestamp",
+    "deadline_status": "Expired",
+    "deadline_timezone": null,
+    "description": "12 Dec 2026 Job Information Organisation/Company FAPESP - São Paulo Research Foundation Research Field Other Researcher Profile Established Researcher (R3) Application Deadline 26 Dec 2026 - 23:59 (UTC) Country Brazil Type of Contract To be defined Job Status Not Applicable Is the job funded through the EU Research Framework Programme? Not funded by a EU programme Is the Job related to staff position within a Research Infrastructure? No Offer Description Activities and context: The fellow will join the CCD in BECCS (CTCCSBio) at USP, which is developing a pioneering BECCS (Bioenergy with Carbon Capture and Storage) pilot project in São Paulo. The research will investigate social perception and acceptance of these technologies, analysing the psychosocial, cultural, and institutional factors influencing societal attitudes, including knowledge of the technology, perceived risks and benefits, institutional trust, values, beliefs, and perceptions of climate justice. The fellow will conduct quantitative and qualitative research involving different social actors and interest groups. Mandatory requirements: PhD in Social Psychology, Psychology, Sociology, Social or Environmental Sciences, or related fields, meeting FAPESP eligibility criteria (less than 7 years since completion). Experience in empirical research and/or data analysis in social or behavioural sciences, using quantitative and/or qualitative methods. Experience in developing and/or applying social research instruments. Research experience in social perception, technology acceptance, attitudes, risk perception, institutional trust, or social behaviour. Proficiency in English. Ability to work in interdisciplinary teams. Desirable requirements: Research experience in CCS/BECCS, bioenergy, climate change, sustainability, or energy transition. Knowledge of theoretical and methodological frameworks related to social perception, technology acceptance, and opinion formation processes. Knowledge of stakeholder engagement and/or public participation processes. Knowledge of climate justice, perceptions of fairness, and governance in the context of the energy transition. Command of Portuguese sufficient to conduct interviews and fieldwork. How to apply: 1. Access the following link: https://sites.usp.br/rcgi/opportunities/ ; 2. Locate the position under reference number 26PDR346; 3. Click on the APPLY button; 4. Complete the application form, providing the required links and information and attaching the requested documents, including a motivation letter, Lattes CV, and copies of undergraduate and postgraduate academic transcripts. This opportunity is open to candidates of any nationality. The selected candidate will receive a FAPESP Post-Doctoral fellowship in the amount of R$ 12,570.00 monthly and a research contingency fund, equivalent to 10% of the annual value of the fellowship which should be spent on items directly related to the research activity. Where to apply Website https://oportunidades.fapesp.br/10111 Requirements Additional Information Eligibility criteria Eligible destination country/ies for fellows: Brazil Eligibility of fellows: country/ies of residence: All Eligibility of fellows: nationality/ies: All Work Location(s) Number of offers available 1 Company/Institute Escola Politécnica, Universidade de São Paulo (Poli-USP) Country Brazil State/Province São Paulo City São Paulo Geofield Contact State/Province São Paulo City São Paulo Website https://oportunidades.fapesp.br/ Street R. Pio XI, 1500 - Alto da Lapa Postal Code 05468-901 STATUS: EXPIRED Apply now Share this page",
+    "eligibility": "restricted",
+    "eligibility_conditions": [
+      "Nationality, qualifications and intended start date require organizer confirmation"
+    ],
+    "eligibility_evidence": [
+      "Completed doctorate required; profile has no completed PhD",
+      "Nationality, qualifications and intended start date require organizer confirmation"
+    ],
+    "eligible_nationalities": "unknown",
+    "first_discovered": "2026-12-26T21:50:16.336280+00:00",
+    "fully_funded_verified": false,
+    "funding_amount": null,
+    "funding_currency": null,
+    "funding_evidence": "",
+    "funding_level": "unknown",
+    "funding_status": "unknown",
+    "funding_verified": false,
+    "geographic_scope": [
+      "Global",
+      "South America"
+    ],
+    "graduation_compatibility": "needs_confirmation",
+    "host_continent": "South America",
+    "host_country": "Brazil",
+    "id": "d4ebe0e8c56f98c83272",
+    "intake": "unknown",
+    "last_updated": "2026-12-26T21:50:16.336280+00:00",
+    "last_verified": "2026-12-26T21:50:16.336280+00:00",
+    "link_validation": "HTTP GET succeeded; opportunity detail parsed 2026-12-26T21:50:16.336280+00:00",
+    "location": "Brazil",
+    "organization": "FAPESP - São Paulo Research Foundation",
+    "original_url": "https://euraxess.ec.europa.eu/jobs/487084",
+    "provenance": {
+      "deadline": "EURAXESS Application Deadline: 26 Dec 2026 - 23:59 (UTC); datetime=2026-12-26T23:59:59+00:00",
+      "listing": "https://euraxess.ec.europa.eu/job-feed"
+    },
+    "recommendation_group": "doctoral",
+    "recommendation_score": 30,
+    "relevance_explanation": [
+      "Profile skills mentioned: none",
+      "Research interests mentioned: sustainability",
+      "Aligned research themes: energy_sustainability",
+      "Career category: research; eligibility: restricted",
+      "Score is prioritization, not an acceptance probability",
+      "Doctoral research is a primary career goal",
+      "Confirm the listed eligibility and availability conditions before applying"
+    ],
+    "relevance_score": 30,
+    "remote": "unknown",
+    "required_qualifications": "Confirm qualifications in the original announcement",
+    "required_skills": "unknown",
+    "review_conflicts": [],
+    "review_sources": [
+      "https://euraxess.ec.europa.eu/jobs/487084"
+    ],
+    "review_status": "",
+    "reviewed_at": "2026-12-26T21:50:16.336280+00:00",
+    "salary": "unknown",
+    "scholarship_information": "unknown",
+    "skills_not_demonstrated": [
+      "sustainability"
+    ],
+    "source_category": "",
+    "source_id": "euraxess",
+    "source_name": "EURAXESS research jobs",
+    "start_date": null,
+    "startup_requirements": "not applicable",
+    "subcategory": "PhD",
+    "tags": [
+      "sustainability"
+    ],
+    "title": "Post-Doctoral Fellowship in Social Psychology / Sociology"
   }
 ]
